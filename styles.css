@@ -62,3 +62,10 @@
   .card-wrap { justify-items: start; }
   .share-card { max-width: 24rem; }
 }
+
+/* Hero icon: a ring of twelve dots around a check. Dots light up in turn once; static when motion is reduced. */
+.hero-art { display: block; width: clamp(80px, 22vw, 112px); margin-bottom: var(--space-3); }
+@media (prefers-reduced-motion: no-preference) {
+  .hero-art .dot { animation: hero-dot-in 0.5s ease-out both; animation-delay: calc(var(--d) * 70ms); }
+}
+@keyframes hero-dot-in { from { opacity: 0; } to { opacity: 1; } }
