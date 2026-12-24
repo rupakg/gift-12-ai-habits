@@ -39,6 +39,15 @@ const safeGift = getGift(14);
 const safeUrl = (safeGift && safeGift.appUrl) || config.hubUrl || "";
 const fmtDate = (s) => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d).toLocaleDateString(undefined, { month: "short", day: "numeric" }); };
 
+const promptGift = getGift(6);
+const promptNote = $("prompt-station-note");
+if (promptGift && promptGift.appUrl) {
+  promptNote.append("Want to try the example prompts? Shape them into a clear, structured prompt with the ");
+  const a = document.createElement("a");
+  a.href = promptGift.appUrl; a.target = "_blank"; a.rel = "noopener"; a.textContent = promptGift.name;
+  promptNote.append(a, " (Gift 6), then paste the result into your AI tool.");
+}
+
 const list = $("habits");
 for (const h of HABITS) {
   const li = document.createElement("li");
