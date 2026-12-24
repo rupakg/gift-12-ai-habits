@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="630" fill="#F7F6F3"/>
+  <rect width="1200" height="14" fill="#7A5A00"/>
+  <text x="80" y="120" font-size="26" letter-spacing="5" fill="#787774">PLAYING SANTA: GIFTS UNWRAPPED</text>
+  <text x="80" y="260" font-size="96" font-weight="700" fill="#111">12 Days of</text>
+  <text x="80" y="360" font-size="96" font-weight="700" fill="#111">AI Habits</text>
+  <text x="80" y="430" font-size="34" fill="#4a4a48">Twelve small habits. Check them</text>
+  <text x="80" y="476" font-size="34" fill="#4a4a48">off, save a share card.</text>
+  <rect x="80" y="516" width="170" height="52" rx="6" fill="#7A5A00"/>
+  <text x="165" y="551" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">Gift 12</text>
+    <rect x="710" y="150" width="140" height="84" rx="10" fill="#7A5A00" stroke="#7A5A00" stroke-width="3"/>
+  <circle cx="744" cy="192" r="19" fill="#fff"/><path d="M735 193l7 8 12-15" fill="none" stroke="#7A5A00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="776" y="182" width="58" height="8" rx="4" fill="#fff"/><rect x="776" y="198" width="38" height="8" rx="4" fill="#fff"/>
+  <rect x="862" y="150" width="140" height="84" rx="10" fill="#7A5A00" stroke="#7A5A00" stroke-width="3"/>
+  <circle cx="896" cy="192" r="19" fill="#fff"/><path d="M887 193l7 8 12-15" fill="none" stroke="#7A5A00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="928" y="182" width="58" height="8" rx="4" fill="#fff"/><rect x="928" y="198" width="38" height="8" rx="4" fill="#fff"/>
+  <rect x="1014" y="150" width="140" height="84" rx="10" fill="#fff" stroke="#D9D7D1" stroke-width="3"/>
+  <circle cx="1048" cy="192" r="19" fill="#E3E2DE"/><text x="1048" y="200" font-size="21" font-weight="700" text-anchor="middle" fill="#111">3</text>
+  <rect x="1080" y="182" width="58" height="8" rx="4" fill="#C9C7C1"/><rect x="1080" y="198" width="38" height="8" rx="4" fill="#C9C7C1"/>
+  <rect x="710" y="250" width="140" height="84" rx="10" fill="#fff" stroke="#D9D7D1" stroke-width="3"/>
+  <circle cx="744" cy="292" r="19" fill="#E3E2DE"/><text x="744" y="300" font-size="21" font-weight="700" text-anchor="middle" fill="#111">4</text>
+  <rect x="776" y="282" width="58" height="8" rx="4" fill="#C9C7C1"/><rect x="776" y="298" width="38" height="8" rx="4" fill="#C9C7C1"/>
+  <rect x="862" y="250" width="140" height="84" rx="10" fill="#7A5A00" stroke="#7A5A00" stroke-width="3"/>
+  <circle cx="896" cy="292" r="19" fill="#fff"/><path d="M887 293l7 8 12-15" fill="none" stroke="#7A5A00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="928" y="282" width="58" height="8" rx="4" fill="#fff"/><rect x="928" y="298" width="38" height="8" rx="4" fill="#fff"/>
+  <rect x="1014" y="250" width="140" height="84" rx="10" fill="#fff" stroke="#D9D7D1" stroke-width="3"/>
+  <circle cx="1048" cy="292" r="19" fill="#E3E2DE"/><text x="1048" y="300" font-size="21" font-weight="700" text-anchor="middle" fill="#111">6</text>
+  <rect x="1080" y="282" width="58" height="8" rx="4" fill="#C9C7C1"/><rect x="1080" y="298" width="38" height="8" rx="4" fill="#C9C7C1"/>
+  <rect x="710" y="350" width="140" height="84" rx="10" fill="#fff" stroke="#D9D7D1" stroke-width="3"/>
+  <circle cx="744" cy="392" r="19" fill="#E3E2DE"/><text x="744" y="400" font-size="21" font-weight="700" text-anchor="middle" fill="#111">7</text>
+  <rect x="776" y="382" width="58" height="8" rx="4" fill="#C9C7C1"/><rect x="776" y="398" width="38" height="8" rx="4" fill="#C9C7C1"/>
+  <rect x="862" y="350" width="140" height="84" rx="10" fill="#fff" stroke="#D9D7D1" stroke-width="3"/>
+  <circle cx="896" cy="392" r="19" fill="#E3E2DE"/><text x="896" y="400" font-size="21" font-weight="700" text-anchor="middle" fill="#111">8</text>
+  <rect x="928" y="382" width="58" height="8" rx="4" fill="#C9C7C1"/><rect x="928" y="398" width="38" height="8" rx="4" fill="#C9C7C1"/>
+  <rect x="1014" y="350" width="140" height="84" rx="10" fill="#7A5A00" stroke="#7A5A00" stroke-width="3"/>
+  <circle cx="1048" cy="392" r="19" fill="#fff"/><path d="M1039 393l7 8 12-15" fill="none" stroke="#7A5A00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="1080" y="382" width="58" height="8" rx="4" fill="#fff"/><rect x="1080" y="398" width="38" height="8" rx="4" fill="#fff"/>
+  <rect x="710" y="450" width="140" height="84" rx="10" fill="#7A5A00" stroke="#7A5A00" stroke-width="3"/>
+  <circle cx="744" cy="492" r="19" fill="#fff"/><path d="M735 493l7 8 12-15" fill="none" stroke="#7A5A00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="776" y="482" width="58" height="8" rx="4" fill="#fff"/><rect x="776" y="498" width="38" height="8" rx="4" fill="#fff"/>
+  <rect x="862" y="450" width="140" height="84" rx="10" fill="#fff" stroke="#D9D7D1" stroke-width="3"/>
+  <circle cx="896" cy="492" r="19" fill="#E3E2DE"/><text x="896" y="500" font-size="21" font-weight="700" text-anchor="middle" fill="#111">11</text>
+  <rect x="928" y="482" width="58" height="8" rx="4" fill="#C9C7C1"/><rect x="928" y="498" width="38" height="8" rx="4" fill="#C9C7C1"/>
+  <rect x="1014" y="450" width="140" height="84" rx="10" fill="#fff" stroke="#D9D7D1" stroke-width="3"/>
+  <circle cx="1048" cy="492" r="19" fill="#E3E2DE"/><text x="1048" y="500" font-size="21" font-weight="700" text-anchor="middle" fill="#111">12</text>
+  <rect x="1080" y="482" width="58" height="8" rx="4" fill="#C9C7C1"/><rect x="1080" y="498" width="38" height="8" rx="4" fill="#C9C7C1"/>
+</svg>
