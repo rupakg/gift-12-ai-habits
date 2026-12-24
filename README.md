@@ -1,72 +1,52 @@
-# Plain template (HTML, CSS, JS)
+# 12 Days of AI Habits (Gift 12)
 
-![App preview](og/og.png)
+![12 Days of AI Habits preview](og/og.png)
 
-Base for the plain-stack gift apps. No build step, no dependencies, no third-party scripts. MIT licensed.
+Twelve small, low-risk habits for using AI tools well. Check each one off at your own pace, watch your progress, and save a share card. Free, MIT licensed, provided as-is.
 
-## Use it
+Part of the Playing Santa: Gifts Unwrapped series. Find every gift at the [Gifting Apps Hub](https://playing-santa-hub.vercel.app/).
 
-1. Copy this folder to `apps/gift-NN-<slug>/` (it is push-ready as its own repo). Then rename the package: `npm pkg set name=gift-NN-<slug>` (same as the folder and GitHub repo; never leave `playing-santa-gift-plain`). `npm run build` fails if the name is wrong.
-2. In `index.html` set `data-gift="N"` on `<html>` (the gift number from `series-config.json`), set `data-skin` (`warm` or `utility`), replace `APP NAME` and the `REPLACE` text, and add your app markup inside `<main>`.
-3. Put app logic in `app.js` (or new modules). Use token variables from `tokens/tokens.css`; never fork the token files.
-4. Run locally: `python3 -m http.server 90NN` in this folder (NN = two-digit gift number, so 9001 for gift 1; the hub uses 9000), then open http://localhost:90NN (ES modules need http, not `file://`).
-5. Checks: `npm run lint` and `npm run build` (the build step only runs the repo check: LICENSE, README, package name equals the app name, disclaimer plumbing, no third-party scripts, key-pattern scan).
+Try it: [12 Days of AI Habits](https://gift-12-ai-habits.vercel.app/)
 
-## What is shared (do not edit the copies)
+**Your progress stays on your device.** Checks are saved in this browser's `localStorage`, and the app sends nothing anywhere. There are no accounts, ads or tracking.
 
-- `series-config.json` and `series-config.js`: series name, title pattern, disclaimer, license and hub URLs, the 16 gifts. Edit only `templates/series-config.json`, then run `python execution/scripts/holiday_sync_templates.py`.
-- `tokens/`: tokens, motion primitives (`fx-fade-rise`, `fx-reveal`, `fx-sparkle`, `fx-ribbon`, `fx-confetti`) and `graphics.js` helpers. Frozen at end of Dec 14.
-- `scripts/check-repo.mjs`: shared repo check, also run in CI.
+## How to use
 
-## Shell
+1. Read the twelve habits. Each has a short description and a generic example prompt under "Try it". Swap in your own topic and keep private details out.
+2. Try a habit, then tick its checkbox. Go in any order; nothing locks. The date you ticked it is saved.
+3. Watch **Your progress**: the count out of 12, the bar, days active, your current streak and the next habit up.
+4. Under **Share card**, press **Download PNG** to save the picture. On a phone, **Share image** opens the share sheet where the browser supports it, and **Show image** displays the picture so you can press and hold to save it.
+5. Under **Your data**, press **Export JSON** to keep a copy of your progress, and **Import JSON** to add a saved copy back (it only adds checks, never removes them).
+6. **Start over** unchecks everything after you confirm. Export first if you want to keep it.
 
-`shell.js` renders the header and footer from config: disclaimer, MIT link, "Gift N" badge (no total) and hub link, then the author credit ("Made with a red heart by Rupak Ganguly", linked) and a "Follow: Substack | X | LinkedIn" row, both centered on their own lines. The credit and links come from `author` in `series-config.json` (single source, synced by `holiday_sync_templates.py`); never retype them. Favicons (`favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`) are generated per app by `execution/scripts/holiday_favicons.py --app . --patch-html` (accent from the gift's config; Next.js: `--out public`). `share.js` provides the share button (Web Share API, copy-link fallback). Copy is never retyped per app.
+## Stack
 
-## Data and "Data as of"
+Plain HTML, CSS and ES modules. No dependencies, no build step, no backend, no third-party scripts, no API keys, system fonts only. Progress is stored in `localStorage` under `aihabits.v1`.
 
-Put data in `data/*.json` with a `dataAsOf` field and call `loadData("name")` from `app.js`; the "Data as of" line fills itself.
+## Run it
+
+```
+python3 -m http.server 9012   # then open http://localhost:9012 (ES modules need http, not file://)
+npm test                      # habit engine and share card layout (node:test, Node 20+)
+npm run lint
+npm run build                 # repo check: LICENSE, README, disclaimer, no third-party scripts, key scan
+node --experimental-websocket scripts/browser-check.mjs [outDir]   # optional: needs Google Chrome
+```
+
+## How it works
+
+- `habits.js` holds the twelve habits and the pure logic: toggle, progress, streaks (computed from the saved dates, never stored), storage, JSON export and import. `card.js` draws the 1080 x 1350 share card on a canvas with system fonts and holds the tested layout rules.
+- Export files carry `format: "ai-habits"`. Import reads only habit ids, done flags and dates, so text in a file is never inserted as markup.
+- The share card shows only the count and the twelve short labels.
 
 ## Open Graph
 
-Per-app image slot: `og/og.png` (1200 x 630). Replace the `REPLACE_ME` host in `index.html` once the Vercel URL exists. Check the preview on the unlisted URL before release and never change the image afterwards.
-
-## Motion
-
-Animate `transform` and `opacity` only. Define animations inside `@media (prefers-reduced-motion: no-preference)`. See `tokens/motion.css`. No external assets.
-
-## Security
-
-`vercel.json` sets a strict Content-Security-Policy (self only), which also blocks accidental third-party scripts. Inline `<script>` is not allowed by it.
+`og/og.png` is an original 1200 x 630 image (source `og/og.svg`, rendered with `rsvg-convert`).
 
 ## Attributions
 
-List any third-party art, fonts or code here (none by default).
-
-## Responsive checklist
-
-- [ ] Viewport meta (`width=device-width, initial-scale=1, viewport-fit=cover`) or Next.js `viewport` export present (enforced by `check-repo.mjs`).
-- [ ] No horizontal scroll at 320 px wide; test 320, 375, 414, 768.
-- [ ] Mobile-first CSS; breakpoints 360, 600, 900 px; fluid type and spacing from tokens.
-- [ ] Tap targets at least 44x44 px (`--tap`); spacing between adjacent targets.
-- [ ] Inputs at 16 px font-size minimum (no iOS zoom).
-- [ ] `100dvh`, never `100vh`; safe-area insets respected (`--safe-*`).
-- [ ] Canvas sized with `fitCanvas()` (devicePixelRatio); SVG uses viewBox and `width: 100%`.
-- [ ] Every hover effect has a touch equivalent (`:active` or `:focus-visible`); use `@media (hover: hover)`.
-- [ ] Print output unchanged.
-- [ ] Checked on a real phone before release (not done by the foundation build).
+All art (share card, OG image, favicon) is original and drawn in code. System fonts only. No third-party assets or code.
 
 ## License
 
 MIT, see `LICENSE`. Hosting: Vercel (`*.vercel.app`).
-
-## App README (required in every gift repo)
-
-Each gift's README starts with its title, a one-paragraph description, then these lines, each on its own line:
-
-```
-Part of the Playing Santa: Gifts Unwrapped series. Find every gift at the [Gifting Apps Hub](https://playing-santa-hub.vercel.app/).
-
-Try it: [<App name>](https://gift-NN-<slug>.vercel.app/)
-```
-
-Then a `## How to use` section (numbered, step by step, using the exact button and field names from the UI, with separate sender and receiver paths where the app has both), placed before `## Stack`. Take the hub and app URLs from `series-config.json`; fill the app link once the Vercel URL exists.

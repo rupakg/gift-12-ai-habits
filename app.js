@@ -63,7 +63,7 @@ for (const h of HABITS) {
     p.className = "crosslink";
     const a = document.createElement("a");
     a.href = safeUrl; a.target = "_blank"; a.rel = "noopener";
-    a.textContent = safeGift && safeGift.appUrl ? "Open Safe to Share? (Gift 14)" : "Safe to Share? is Gift 14 in the series (find it at the hub)";
+    a.textContent = safeGift && safeGift.appUrl ? "Open Safe to Share? (Gift 14)" : "Safe to Share? (Gift 14), find it at the hub";
     p.append(a);
     li.querySelector(".habit-body").append(p);
   }
