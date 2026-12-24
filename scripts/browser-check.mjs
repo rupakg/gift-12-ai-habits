@@ -43,7 +43,7 @@ let fails = 0;
 const check = (ok, msg) => { console.log((ok ? "ok   " : "FAIL ") + msg); if (!ok) fails++; };
 
 const NOHSCROLL = `document.documentElement.scrollWidth <= window.innerWidth`;
-const SMALLTAPS = `[...document.querySelectorAll("button:not([hidden]), summary, input:not([hidden]):not([type=checkbox]), .tap-row, .footer-links a, .site-brand, .crosslink a")].filter(e => e.offsetParent && e.getBoundingClientRect().height > 0 && e.getBoundingClientRect().height < 43.5).map(e => e.id || e.className || e.tagName)`;
+const SMALLTAPS = `[...document.querySelectorAll("button:not([hidden]), summary, input:not([hidden]):not([type=checkbox]), .tap-row, .footer-links a, .site-brand, .crosslink a, #prompt-station-note a")].filter(e => e.offsetParent && e.getBoundingClientRect().height > 0 && e.getBoundingClientRect().height < 43.5).map(e => e.id || e.className || e.tagName)`;
 const click = (sel) => ev(`document.querySelector(${JSON.stringify(sel)}).click()`);
 const toggleHabit = async (n) => { await click(`#habit-${n}`); await sleep(120); };
 const stored = () => ev(`JSON.parse(localStorage.getItem("aihabits.v1") || "null")`);

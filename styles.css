@@ -42,6 +42,7 @@
 .try-text { overflow-wrap: anywhere; }
 .habit-done { font-size: var(--text-sm); color: var(--accent); font-weight: 600; }
 .crosslink a { display: inline-flex; align-items: center; min-height: var(--tap); font-weight: 600; }
+#prompt-station-note a { display: inline-flex; align-items: center; min-height: var(--tap); font-weight: 600; }
 
 /* Share card */
 .card-wrap { display: grid; justify-items: center; margin-bottom: var(--space-4); }
