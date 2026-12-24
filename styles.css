@@ -3,5 +3,62 @@
 @import url("tokens/motion.css");
 
 /* App-specific styles go below. Use token variables only; no hard-coded colors. */
+:root { color-scheme: light; }
+[hidden] { display: none !important; }
+.site-main { min-width: 0; max-width: 100%; overflow-x: clip; }
+.lede { color: var(--muted); }
+.sec-title { font-size: var(--text-xl); margin: 0 0 var(--space-3); }
+.block { margin-top: var(--space-7); }
+.block > .hint { margin-bottom: var(--space-4); }
+.hint { color: var(--muted); font-size: var(--text-sm); margin: var(--space-2) 0 0; }
+.hint:empty { display: none; }
+.note { margin-top: var(--space-6); }
+
+/* Progress summary */
+.summary { margin-top: calc(-1 * var(--space-2)); }
+.big { font-family: var(--font-display); font-size: var(--text-3xl); font-weight: 700; letter-spacing: var(--tracking-tight); line-height: var(--leading-tight); color: var(--accent); margin: 0 0 var(--space-4); }
+.track { height: 0.9rem; border-radius: var(--radius-pill); background: var(--border); overflow: hidden; }
+.fill { height: 100%; width: 100%; border-radius: var(--radius-pill); background: var(--accent); transform-origin: left center; transform: scaleX(0); }
+@media (prefers-reduced-motion: no-preference) { .fill { transition: transform var(--dur-slow) var(--ease-spring); } }
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-3); margin: var(--space-5) 0 0; }
+.stats > div { min-width: 0; }
+.stats dt { font-size: var(--text-xs); text-transform: uppercase; letter-spacing: var(--tracking-wide); color: var(--muted); }
+.stats dd { margin: var(--space-1) 0 0; font-weight: 700; font-size: var(--text-lg); overflow-wrap: anywhere; }
+
+/* Habit list */
+.habits { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-3); }
+.habit { padding: var(--space-3) var(--space-4); border-left: 4px solid var(--border); }
+.habit.is-done { border-left-color: var(--accent); background: var(--accent-soft); }
+.habit-head { align-items: flex-start; padding-block: var(--space-2); gap: var(--space-3); }
+.habit-head input[type="checkbox"] { flex: none; width: 1.6rem; height: 1.6rem; margin: 0.1rem 0 0; }
+.habit-text { display: grid; gap: var(--space-1); min-width: 0; }
+.day { font-size: var(--text-xs); text-transform: uppercase; letter-spacing: var(--tracking-wide); color: var(--accent); font-weight: 700; }
+.habit-title { font-weight: 700; font-size: var(--text-lg); line-height: 1.25; }
+.habit-body { padding-left: calc(1.6rem + var(--space-3)); }
+.habit-body p { max-width: none; margin: 0 0 var(--space-2); }
+.habit-detail { color: var(--muted); }
+.try { display: grid; gap: var(--space-1); padding: var(--space-2) var(--space-3); border-left: 3px solid var(--accent); background: var(--surface-2); border-radius: 0 var(--radius-md) var(--radius-md) 0; font-size: var(--text-sm); }
+.try-label { font-size: var(--text-xs); text-transform: uppercase; letter-spacing: var(--tracking-wide); font-weight: 700; color: var(--muted); }
+.try-text { overflow-wrap: anywhere; }
+.habit-done { font-size: var(--text-sm); color: var(--accent); font-weight: 600; }
+.crosslink a { display: inline-flex; align-items: center; min-height: var(--tap); font-weight: 600; }
+
+/* Share card */
+.card-wrap { display: grid; justify-items: center; margin-bottom: var(--space-4); }
+.share-card { display: block; width: 100%; max-width: 22rem; aspect-ratio: 1080 / 1350; height: auto; border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--surface); }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.hold { margin-top: var(--space-4); display: grid; justify-items: center; gap: var(--space-2); }
+.hold img { width: 100%; max-width: 22rem; height: auto; border: 1px solid var(--border); border-radius: var(--radius-md); }
+.confirm { margin-top: var(--space-4); border-color: var(--accent); }
+.confirm p { max-width: none; }
+
 .share { margin-top: var(--space-6); display: grid; gap: var(--space-3); justify-items: start; }
 .share input { width: 100%; max-width: 32rem; }
+
+@media (min-width: 600px) {
+  .stats dd { font-size: var(--text-xl); }
+  .habit { padding: var(--space-3) var(--space-5); }
+  .card-wrap { justify-items: start; }
+  .share-card { max-width: 24rem; }
+}

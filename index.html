@@ -1,24 +1,24 @@
 <!doctype html>
 <!-- Per-app edits: data-gift (gift number from series-config), data-skin, title/meta below, and the <main> content. -->
-<html lang="en" data-skin="warm" data-gift="1">
+<html lang="en" data-skin="utility" data-gift="12">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>APP NAME</title>
-  <meta name="description" content="REPLACE: one sentence on what this gift does.">
-  <meta name="theme-color" content="#FBF6EE">
+  <title>12 Days of AI Habits</title>
+  <meta name="description" content="Twelve small, low-risk habits for using AI tools well. Check them off at your own pace, see your progress and save a share card. Free.">
+  <meta name="theme-color" content="#F7F6F3">
 
-  <!-- Open Graph and Twitter. Replace the REPLACE_ME host after the Vercel URL exists.
+  <!-- Open Graph and Twitter. Replace the gift-12-ai-habits host after the Vercel URL exists.
        Per-app image slot: /og/og.png (1200x630). Never change it after release. -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="APP NAME">
-  <meta property="og:description" content="REPLACE: one sentence on what this gift does.">
-  <meta property="og:image" content="https://REPLACE_ME.vercel.app/og/og.png">
-  <meta property="og:url" content="https://REPLACE_ME.vercel.app/">
+  <meta property="og:title" content="12 Days of AI Habits">
+  <meta property="og:description" content="Twelve small, low-risk habits for using AI tools well. Check them off at your own pace, see your progress and save a share card. Free.">
+  <meta property="og:image" content="https://gift-12-ai-habits.vercel.app/og/og.png">
+  <meta property="og:url" content="https://gift-12-ai-habits.vercel.app/">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="APP NAME">
-  <meta name="twitter:description" content="REPLACE: one sentence on what this gift does.">
-  <meta name="twitter:image" content="https://REPLACE_ME.vercel.app/og/og.png">
+  <meta name="twitter:title" content="12 Days of AI Habits">
+  <meta name="twitter:description" content="Twelve small, low-risk habits for using AI tools well. Check them off at your own pace, see your progress and save a share card. Free.">
+  <meta name="twitter:image" content="https://gift-12-ai-habits.vercel.app/og/og.png">
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
@@ -34,17 +34,71 @@
     <div class="hero-band">
       <div class="container container--narrow">
         <p class="eyebrow" id="gift-eyebrow"></p>
-        <h1 class="fx-fade-rise" id="app-title">APP NAME</h1>
-        <p class="fx-fade-rise" style="--i: 1">REPLACE: what this gift does, in a sentence or two.</p>
+        <h1 class="fx-fade-rise" id="app-title">12 Days of AI Habits</h1>
+        <p class="fx-fade-rise lede" style="--i: 1">Twelve small habits for using AI tools well. Try one a day, or in any order, and check each off when you have tried it.</p>
       </div>
     </div>
-    <div class="container container--narrow">
-      <!-- App content goes here -->
 
-      <p class="data-as-of" id="data-as-of" hidden></p>
+    <div class="container container--narrow">
+      <section class="card summary" aria-labelledby="progress-title">
+        <h2 id="progress-title" class="sec-title">Your progress</h2>
+        <p class="big" id="big-count" aria-live="polite">0 of 12</p>
+        <div class="track" id="track" role="progressbar" aria-labelledby="progress-title" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0" aria-valuetext="0 of 12 habits done"><div class="fill" id="fill"></div></div>
+        <dl class="stats">
+          <div><dt>Days active</dt><dd id="stat-days">0</dd></div>
+          <div><dt>Current streak</dt><dd id="stat-streak">0</dd></div>
+          <div><dt>Next up</dt><dd id="stat-next">Day 1</dd></div>
+        </dl>
+        <p class="hint" id="progress-note"></p>
+      </section>
+
+      <section aria-labelledby="habits-title" class="block">
+        <h2 id="habits-title" class="sec-title">The twelve habits</h2>
+        <p class="hint">There is no lock and no deadline. Check a habit once you have tried it. The example prompts are generic; swap in your own topic and keep private details out.</p>
+        <ol class="habits" id="habits"></ol>
+      </section>
+
+      <section aria-labelledby="card-title" class="block">
+        <h2 id="card-title" class="sec-title">Share card</h2>
+        <p class="hint">A picture of your progress. It shows only the count and the twelve short labels, never your prompts or anything you type.</p>
+        <div class="card-wrap">
+          <canvas id="card-canvas" class="share-card" width="1080" height="1350" role="img" aria-label="Progress card"></canvas>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn" id="share-img-btn" hidden>Share image</button>
+          <button type="button" class="btn" id="download-btn">Download PNG</button>
+          <button type="button" class="btn btn--ghost" id="show-img-btn" aria-expanded="false" aria-controls="hold-panel">Show image</button>
+        </div>
+        <p class="hint" id="card-status" role="status" aria-live="polite"></p>
+        <div id="hold-panel" class="hold" tabindex="-1" hidden>
+          <p class="hint">On a phone, press and hold the picture, then choose Save Image or Add to Photos.</p>
+          <img id="hold-img" alt="Your progress card as a picture" width="1080" height="1350">
+        </div>
+      </section>
+
+      <section aria-labelledby="data-title" class="block">
+        <h2 id="data-title" class="sec-title">Your data</h2>
+        <p class="hint"><strong>Your checks stay on your device.</strong> They are saved in this browser only, and the app sends them nowhere. There are no accounts, ads or tracking. If you share the card image, it goes where you choose. Clearing this site's data in your browser removes your progress, so save a JSON copy first.</p>
+        <div class="actions">
+          <button type="button" class="btn btn--ghost" id="export-btn">Export JSON</button>
+          <button type="button" class="btn btn--ghost" id="import-btn">Import JSON</button>
+          <button type="button" class="btn btn--ghost" id="reset-btn" aria-expanded="false" aria-controls="reset-panel">Start over</button>
+          <input type="file" id="import-file" accept=".json,application/json" hidden>
+        </div>
+        <div class="confirm card" id="reset-panel" role="group" aria-label="Confirm start over" hidden>
+          <p><strong>Uncheck all twelve habits on this device?</strong> This cannot be undone. Export a JSON copy first if you want to keep your progress.</p>
+          <div class="actions">
+            <button type="button" class="btn" id="reset-yes">Yes, start over</button>
+            <button type="button" class="btn btn--ghost" id="reset-no">Keep my progress</button>
+          </div>
+        </div>
+        <p class="hint" id="data-status" role="status" aria-live="polite"></p>
+      </section>
+
+      <p class="hint note">These habits are a starting point, not advice, and results vary. Check your organization's policy and the tool's data settings before you paste anything into an AI tool.</p>
 
       <div class="share">
-        <button type="button" class="btn" id="share-btn">Share this gift</button>
+        <button type="button" class="btn btn--ghost" id="share-btn">Share this app</button>
         <p class="data-as-of" id="share-status" role="status" aria-live="polite"></p>
         <input id="share-fallback" type="text" readonly hidden aria-label="Link to copy">
       </div>
