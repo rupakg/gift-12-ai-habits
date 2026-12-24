@@ -63,9 +63,13 @@
   .share-card { max-width: 24rem; }
 }
 
-/* Hero icon: a ring of twelve dots around a check. Dots light up in turn once; static when motion is reduced. */
+/* Hero icon: a ring of twelve dots around a chat bubble with a sparkle (AI). Dots light up in turn once, then the sparkle pops in; static when motion is reduced. */
 .hero-art { display: block; width: clamp(80px, 22vw, 112px); margin-bottom: var(--space-3); }
 @media (prefers-reduced-motion: no-preference) {
   .hero-art .dot { animation: hero-dot-in 0.5s ease-out both; animation-delay: calc(var(--d) * 70ms); }
 }
+@media (prefers-reduced-motion: no-preference) {
+  .hero-art .spark { transform-box: fill-box; transform-origin: center; animation: hero-spark-pop 0.9s cubic-bezier(0.34, 1.56, 0.64, 1) 0.9s both; }
+}
+@keyframes hero-spark-pop { from { transform: scale(0.2); opacity: 0; } }
 @keyframes hero-dot-in { from { opacity: 0; } to { opacity: 1; } }
