@@ -13,6 +13,7 @@ Try it: [12 Days of AI Habits](https://gift-12-ai-habits.vercel.app/)
 ## How to use
 
 1. Read the twelve habits. Each has a short description and a generic example prompt under "Try it". Swap in your own topic and keep private details out.
+   To shape an example prompt into a clear, structured one, use the [Prompt Wrapping Station](https://gift-06-prompt-wrapping-station.vercel.app/) (Gift 6), then paste the result into your AI tool.
 2. Try a habit, then tick its checkbox. Go in any order; nothing locks. The date you ticked it is saved.
 3. Watch **Your progress**: the count out of 12, the bar, days active, your current streak and the next habit up.
 4. Under **Share card**, press **Download PNG** to save the picture. On a phone, **Share image** opens the share sheet where the browser supports it, and **Show image** displays the picture so you can press and hold to save it.
