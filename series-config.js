@@ -167,7 +167,7 @@ const config = {
       "effort": "S",
       "skin": "utility",
       "accent": "#7A5A00",
-      "appUrl": "",
+      "appUrl": "https://gift-12-ai-habits.vercel.app/",
       "postUrl": ""
     },
     {
