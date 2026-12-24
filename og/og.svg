@@ -8,40 +8,21 @@
   <text x="80" y="476" font-size="34" fill="#4a4a48">off, save a share card.</text>
   <rect x="80" y="516" width="170" height="52" rx="6" fill="#7A5A00"/>
   <text x="165" y="551" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">Gift 12</text>
-    <rect x="710" y="150" width="140" height="84" rx="10" fill="#7A5A00" stroke="#7A5A00" stroke-width="3"/>
-  <circle cx="744" cy="192" r="19" fill="#fff"/><path d="M735 193l7 8 12-15" fill="none" stroke="#7A5A00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="776" y="182" width="58" height="8" rx="4" fill="#fff"/><rect x="776" y="198" width="38" height="8" rx="4" fill="#fff"/>
-  <rect x="862" y="150" width="140" height="84" rx="10" fill="#7A5A00" stroke="#7A5A00" stroke-width="3"/>
-  <circle cx="896" cy="192" r="19" fill="#fff"/><path d="M887 193l7 8 12-15" fill="none" stroke="#7A5A00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="928" y="182" width="58" height="8" rx="4" fill="#fff"/><rect x="928" y="198" width="38" height="8" rx="4" fill="#fff"/>
-  <rect x="1014" y="150" width="140" height="84" rx="10" fill="#fff" stroke="#D9D7D1" stroke-width="3"/>
-  <circle cx="1048" cy="192" r="19" fill="#E3E2DE"/><text x="1048" y="200" font-size="21" font-weight="700" text-anchor="middle" fill="#111">3</text>
-  <rect x="1080" y="182" width="58" height="8" rx="4" fill="#C9C7C1"/><rect x="1080" y="198" width="38" height="8" rx="4" fill="#C9C7C1"/>
-  <rect x="710" y="250" width="140" height="84" rx="10" fill="#fff" stroke="#D9D7D1" stroke-width="3"/>
-  <circle cx="744" cy="292" r="19" fill="#E3E2DE"/><text x="744" y="300" font-size="21" font-weight="700" text-anchor="middle" fill="#111">4</text>
-  <rect x="776" y="282" width="58" height="8" rx="4" fill="#C9C7C1"/><rect x="776" y="298" width="38" height="8" rx="4" fill="#C9C7C1"/>
-  <rect x="862" y="250" width="140" height="84" rx="10" fill="#7A5A00" stroke="#7A5A00" stroke-width="3"/>
-  <circle cx="896" cy="292" r="19" fill="#fff"/><path d="M887 293l7 8 12-15" fill="none" stroke="#7A5A00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="928" y="282" width="58" height="8" rx="4" fill="#fff"/><rect x="928" y="298" width="38" height="8" rx="4" fill="#fff"/>
-  <rect x="1014" y="250" width="140" height="84" rx="10" fill="#fff" stroke="#D9D7D1" stroke-width="3"/>
-  <circle cx="1048" cy="292" r="19" fill="#E3E2DE"/><text x="1048" y="300" font-size="21" font-weight="700" text-anchor="middle" fill="#111">6</text>
-  <rect x="1080" y="282" width="58" height="8" rx="4" fill="#C9C7C1"/><rect x="1080" y="298" width="38" height="8" rx="4" fill="#C9C7C1"/>
-  <rect x="710" y="350" width="140" height="84" rx="10" fill="#fff" stroke="#D9D7D1" stroke-width="3"/>
-  <circle cx="744" cy="392" r="19" fill="#E3E2DE"/><text x="744" y="400" font-size="21" font-weight="700" text-anchor="middle" fill="#111">7</text>
-  <rect x="776" y="382" width="58" height="8" rx="4" fill="#C9C7C1"/><rect x="776" y="398" width="38" height="8" rx="4" fill="#C9C7C1"/>
-  <rect x="862" y="350" width="140" height="84" rx="10" fill="#fff" stroke="#D9D7D1" stroke-width="3"/>
-  <circle cx="896" cy="392" r="19" fill="#E3E2DE"/><text x="896" y="400" font-size="21" font-weight="700" text-anchor="middle" fill="#111">8</text>
-  <rect x="928" y="382" width="58" height="8" rx="4" fill="#C9C7C1"/><rect x="928" y="398" width="38" height="8" rx="4" fill="#C9C7C1"/>
-  <rect x="1014" y="350" width="140" height="84" rx="10" fill="#7A5A00" stroke="#7A5A00" stroke-width="3"/>
-  <circle cx="1048" cy="392" r="19" fill="#fff"/><path d="M1039 393l7 8 12-15" fill="none" stroke="#7A5A00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="1080" y="382" width="58" height="8" rx="4" fill="#fff"/><rect x="1080" y="398" width="38" height="8" rx="4" fill="#fff"/>
-  <rect x="710" y="450" width="140" height="84" rx="10" fill="#7A5A00" stroke="#7A5A00" stroke-width="3"/>
-  <circle cx="744" cy="492" r="19" fill="#fff"/><path d="M735 493l7 8 12-15" fill="none" stroke="#7A5A00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="776" y="482" width="58" height="8" rx="4" fill="#fff"/><rect x="776" y="498" width="38" height="8" rx="4" fill="#fff"/>
-  <rect x="862" y="450" width="140" height="84" rx="10" fill="#fff" stroke="#D9D7D1" stroke-width="3"/>
-  <circle cx="896" cy="492" r="19" fill="#E3E2DE"/><text x="896" y="500" font-size="21" font-weight="700" text-anchor="middle" fill="#111">11</text>
-  <rect x="928" y="482" width="58" height="8" rx="4" fill="#C9C7C1"/><rect x="928" y="498" width="38" height="8" rx="4" fill="#C9C7C1"/>
-  <rect x="1014" y="450" width="140" height="84" rx="10" fill="#fff" stroke="#D9D7D1" stroke-width="3"/>
-  <circle cx="1048" cy="492" r="19" fill="#E3E2DE"/><text x="1048" y="500" font-size="21" font-weight="700" text-anchor="middle" fill="#111">12</text>
-  <rect x="1080" y="482" width="58" height="8" rx="4" fill="#C9C7C1"/><rect x="1080" y="498" width="38" height="8" rx="4" fill="#C9C7C1"/>
+  <g transform="translate(678 78) scale(4.2)">
+    <circle cx="60.0" cy="16.0" r="5.5" fill="#7A5A00"/>
+    <circle cx="82.0" cy="21.9" r="5.5" fill="#7A5A00"/>
+    <circle cx="98.1" cy="38.0" r="5.5" fill="#7A5A00"/>
+    <circle cx="104.0" cy="60.0" r="5.5" fill="#7A5A00"/>
+    <circle cx="98.1" cy="82.0" r="5.5" fill="#7A5A00"/>
+    <circle cx="82.0" cy="98.1" r="5.5" fill="#7A5A00"/>
+    <circle cx="60.0" cy="104.0" r="5.5" fill="#7A5A00"/>
+    <circle cx="38.0" cy="98.1" r="5.5" fill="#7A5A00"/>
+    <circle cx="21.9" cy="82.0" r="5.5" fill="#7A5A00"/>
+    <circle cx="16.0" cy="60.0" r="5.5" fill="#7A5A00"/>
+    <circle cx="21.9" cy="38.0" r="5.5" fill="#7A5A00"/>
+    <circle cx="38.0" cy="21.9" r="5.5" fill="#7A5A00"/>
+    <path d="M40 40 H80 A8 8 0 0 1 88 48 V70 A8 8 0 0 1 80 78 H58 L46 88 V78 H40 A8 8 0 0 1 32 70 V48 A8 8 0 0 1 40 40 Z" fill="none" stroke="#7A5A00" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M56 45 C57.5 54 61 57.5 70 59 C61 60.5 57.5 64 56 73 C54.5 64 51 60.5 42 59 C51 57.5 54.5 54 56 45 Z" fill="#7A5A00"/>
+    <path d="M75 48 C75.5 51 76.5 52 79.5 52.5 C76.5 53 75.5 54 75 57 C74.5 54 73.5 53 70.5 52.5 C73.5 52 74.5 51 75 48 Z" fill="#7A5A00" opacity="0.7"/>
+  </g>
 </svg>
