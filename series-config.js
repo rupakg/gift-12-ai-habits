@@ -178,8 +178,8 @@ const config = {
       "stack": "Next.js",
       "effort": "M",
       "skin": "utility",
-      "accent": "#2F4B8A",
-      "appUrl": "",
+      "accent": "#1E7430",
+      "appUrl": "https://gift-13-fresh-start-planner.vercel.app/",
       "postUrl": ""
     },
     {
@@ -191,7 +191,7 @@ const config = {
       "effort": "S",
       "skin": "utility",
       "accent": "#2F6B2F",
-      "appUrl": "",
+      "appUrl": "https://gift-14-safe-to-share.vercel.app/",
       "postUrl": ""
     },
     {
